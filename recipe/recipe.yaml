@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: screen
-  version: "5.0.3"
+  version: "5.0.4"
 
 package:
   name: screen
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://ftp.gnu.org/gnu/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 941c98ffecdca4bff4bbd1cd6f08fbd18967353affc46521040a999dafbd39a2
+  sha256: 8abd465f20e7f5e0eb506557bfdb8f9dea411667a34403aad20b6391c718aa21
   patches:
     - 0001-use-getpwnam-when-pam-is-disabled.patch
 
